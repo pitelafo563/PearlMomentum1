@@ -1,0 +1,16 @@
+# PearlMomentum
+#
+# mode:
+#   native  -> repite el teletransporte de la perla con velocidad relativa (como 1.21.11).
+#              Es el modo recomendado: el cliente nunca pierde su momentum.
+#   reapply -> respaldo: deja pasar el teletransporte vanilla y reaplica la velocidad
+#              un tick despues. Usalo solo si native da problemas.
+mode: native
+
+# Dano que recibe el jugador al teletransportarse (solo modo native). Vanilla: 5.0 (2.5 corazones).
+pearl-damage: 5.0
+
+# Solo modo reapply. Velocidades en bloques por tick (20 ticks = 1 segundo).
+max-horizontal-speed: 4.0
+max-vertical-speed: 4.0
+max-sample-age-ticks: 2

@@ -1,0 +1,19 @@
+name: PearlMomentum
+version: '${version}'
+main: dev.pearlmomentum.PearlMomentumPlugin
+api-version: '26.3'
+description: Restaura el momentum del jugador al teletransportarse con una perla de ender (comportamiento de 1.21.11).
+author: PearlMomentum
+commands:
+  pearlmomentum:
+    description: Administra PearlMomentum
+    usage: /pearlmomentum reload
+    aliases: [pmomentum]
+    permission: pearlmomentum.admin
+permissions:
+  pearlmomentum.use:
+    description: Conserva el momentum al usar perlas de ender
+    default: true
+  pearlmomentum.admin:
+    description: Permite usar /pearlmomentum reload
+    default: op
